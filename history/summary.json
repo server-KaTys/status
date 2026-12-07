@@ -14,7 +14,7 @@
     "timeDay": 720,
     "timeWeek": 905,
     "timeMonth": 903,
-    "timeYear": 947,
+    "timeYear": 948,
     "dailyMinutesDown": {
       "2026-02-03": 160,
       "2026-02-02": 1440,
@@ -42,7 +42,7 @@
     "timeDay": 782,
     "timeWeek": 848,
     "timeMonth": 875,
-    "timeYear": 905,
+    "timeYear": 906,
     "dailyMinutesDown": {
       "2026-02-03": 160,
       "2026-02-02": 1440,
@@ -73,7 +73,7 @@
     "timeDay": 1345,
     "timeWeek": 1578,
     "timeMonth": 1509,
-    "timeYear": 1486,
+    "timeYear": 1487,
     "dailyMinutesDown": {
       "2026-02-03": 160,
       "2026-02-02": 1440,
@@ -131,7 +131,7 @@
     "timeDay": 575,
     "timeWeek": 784,
     "timeMonth": 788,
-    "timeYear": 821,
+    "timeYear": 822,
     "dailyMinutesDown": {
       "2026-01-11": 659,
       "2026-01-10": 16,
@@ -189,7 +189,7 @@
     "timeDay": 649,
     "timeWeek": 869,
     "timeMonth": 795,
-    "timeYear": 844,
+    "timeYear": 845,
     "dailyMinutesDown": {
       "2026-02-03": 160,
       "2026-02-02": 1440,
@@ -243,7 +243,7 @@
     "timeDay": 87,
     "timeWeek": 133,
     "timeMonth": 157,
-    "timeYear": 177,
+    "timeYear": 176,
     "dailyMinutesDown": {
       "2026-02-03": 160,
       "2026-02-02": 1440,
@@ -321,7 +321,7 @@
     "timeDay": 652,
     "timeWeek": 669,
     "timeMonth": 648,
-    "timeYear": 693,
+    "timeYear": 694,
     "dailyMinutesDown": {
       "2026-02-03": 160,
       "2026-02-02": 1440,
@@ -375,7 +375,7 @@
     "timeDay": 762,
     "timeWeek": 851,
     "timeMonth": 781,
-    "timeYear": 781,
+    "timeYear": 782,
     "dailyMinutesDown": {
       "2026-02-03": 161,
       "2026-02-02": 1440,
@@ -392,16 +392,16 @@
     "url": "kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-smtp-port-25",
-    "status": "down",
-    "uptime": "98.22%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "91.23%",
-    "uptimeMonth": "88.92%",
-    "uptimeYear": "97.40%",
+    "status": "up",
+    "uptime": "98.18%",
+    "uptimeDay": "75.67%",
+    "uptimeWeek": "87.76%",
+    "uptimeMonth": "88.12%",
+    "uptimeYear": "97.33%",
     "time": 121,
-    "timeDay": 90,
-    "timeWeek": 122,
-    "timeMonth": 116,
+    "timeDay": 120,
+    "timeWeek": 125,
+    "timeMonth": 117,
     "timeYear": 120,
     "dailyMinutesDown": {
       "2026-02-03": 161,
@@ -425,7 +425,8 @@
       "2026-11-26": 1151,
       "2026-11-30": 770,
       "2026-12-01": 113,
-      "2026-12-06": 1
+      "2026-12-07": 44,
+      "2026-12-06": 307
     }
   },
   {
@@ -527,7 +528,7 @@
     "timeDay": 1027,
     "timeWeek": 1165,
     "timeMonth": 1092,
-    "timeYear": 1047,
+    "timeYear": 1049,
     "dailyMinutesDown": {
       "2026-02-03": 161,
       "2026-02-02": 1440,
