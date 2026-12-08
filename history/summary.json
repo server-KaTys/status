@@ -11,9 +11,9 @@
     "uptimeMonth": "99.53%",
     "uptimeYear": "98.50%",
     "time": 969,
-    "timeDay": 0,
-    "timeWeek": 953,
-    "timeMonth": 903,
+    "timeDay": 840,
+    "timeWeek": 939,
+    "timeMonth": 901,
     "timeYear": 947,
     "dailyMinutesDown": {
       "2026-02-03": 160,
@@ -394,9 +394,9 @@
     "slug": "mail-smtp-port-25",
     "status": "up",
     "uptime": "98.19%",
-    "uptimeDay": "99.75%",
-    "uptimeWeek": "95.37%",
-    "uptimeMonth": "88.11%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "95.61%",
+    "uptimeMonth": "88.12%",
     "uptimeYear": "97.33%",
     "time": 121,
     "timeDay": 92,
@@ -426,8 +426,7 @@
       "2026-11-30": 770,
       "2026-12-01": 113,
       "2026-12-07": 44,
-      "2026-12-06": 307,
-      "2026-12-08": 4
+      "2026-12-06": 307
     }
   },
   {
