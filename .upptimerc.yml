@@ -110,6 +110,26 @@ sites:
     url: https://thornhill-utilities.com
     expectedStatusCodes:
       - 200
+  - name: 'IPFS'
+    url: https://ipfs.kaki87.net
+    expectedStatusCodes:
+      - 404
+  - name: 'Live-SI'
+    url: https://live-si.de
+    expectedStatusCodes:
+      - 200
+  - name: 'Mastopics'
+    url: https://mastopics.kaki87.net
+    expectedStatusCodes:
+      - 200
+  - name: 'Tesseract'
+    url: https://tesseract.kaki87.net
+    expectedStatusCodes:
+      - 200
+  - name: 'Manjaro Packages'
+    url: https://manjaro-packages.kaki87.net
+    expectedStatusCodes:
+      - 200
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
