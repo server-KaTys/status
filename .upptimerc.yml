@@ -114,7 +114,7 @@ sites:
     url: https://ipfs.kaki87.net
     expectedStatusCodes:
       - 404
-  - name: 'Live-SI'
+  - name: 'live-si.de'
     url: https://live-si.de
     expectedStatusCodes:
       - 200
