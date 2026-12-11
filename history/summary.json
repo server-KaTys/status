@@ -64,11 +64,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/git.kaki87.net.ico",
     "slug": "git",
     "status": "down",
-    "uptime": "99.07%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.37%",
+    "uptime": "99.06%",
+    "uptimeDay": "91.72%",
+    "uptimeWeek": "98.82%",
+    "uptimeMonth": "99.73%",
+    "uptimeYear": "98.35%",
     "time": 1446,
     "timeDay": 1449,
     "timeWeek": 1708,
@@ -86,7 +86,7 @@
       "2026-08-15": 469,
       "2026-10-25": 222,
       "2026-11-09": 197,
-      "2026-12-11": 1
+      "2026-12-11": 119
     }
   },
   {
@@ -95,11 +95,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "git-ssh",
     "status": "down",
-    "uptime": "99.13%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.45%",
+    "uptime": "99.12%",
+    "uptimeDay": "91.75%",
+    "uptimeWeek": "98.82%",
+    "uptimeMonth": "99.73%",
+    "uptimeYear": "98.43%",
     "time": 121,
     "timeDay": 128,
     "timeWeek": 127,
@@ -115,7 +115,7 @@
       "2026-01-28": 132,
       "2026-03-03": 177,
       "2026-08-15": 468,
-      "2026-12-11": 1
+      "2026-12-11": 119
     }
   },
   {
@@ -756,18 +756,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/mastopics.kaki87.net.ico",
     "slug": "mastopics",
     "status": "down",
-    "uptime": "99.89%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.89%",
-    "uptimeMonth": "99.89%",
-    "uptimeYear": "99.89%",
+    "uptime": "90.19%",
+    "uptimeDay": "90.19%",
+    "uptimeWeek": "90.19%",
+    "uptimeMonth": "90.19%",
+    "uptimeYear": "90.19%",
     "time": 1476,
     "timeDay": 1476,
     "timeWeek": 1476,
     "timeMonth": 1476,
     "timeYear": 1476,
     "dailyMinutesDown": {
-      "2026-12-11": 1
+      "2026-12-11": 119
     }
   },
   {
