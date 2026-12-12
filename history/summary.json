@@ -65,7 +65,7 @@
     "slug": "git",
     "status": "up",
     "uptime": "99.05%",
-    "uptimeDay": "91.50%",
+    "uptimeDay": "91.63%",
     "uptimeWeek": "97.64%",
     "uptimeMonth": "99.46%",
     "uptimeYear": "98.33%",
@@ -96,7 +96,7 @@
     "slug": "git-ssh",
     "status": "up",
     "uptime": "99.11%",
-    "uptimeDay": "91.50%",
+    "uptimeDay": "91.63%",
     "uptimeWeek": "97.65%",
     "uptimeMonth": "99.46%",
     "uptimeYear": "98.41%",
@@ -396,8 +396,8 @@
     "slug": "mail-smtp-port-25",
     "status": "up",
     "uptime": "98.18%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "94.60%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "94.62%",
     "uptimeMonth": "87.68%",
     "uptimeYear": "97.30%",
     "time": 121,
@@ -429,8 +429,7 @@
       "2026-12-01": 113,
       "2026-12-07": 44,
       "2026-12-06": 307,
-      "2026-12-10": 192,
-      "2026-12-12": 2
+      "2026-12-10": 192
     }
   },
   {
@@ -758,7 +757,7 @@
     "slug": "mastopics",
     "status": "up",
     "uptime": "91.06%",
-    "uptimeDay": "91.51%",
+    "uptimeDay": "91.64%",
     "uptimeWeek": "91.06%",
     "uptimeMonth": "91.06%",
     "uptimeYear": "91.06%",
