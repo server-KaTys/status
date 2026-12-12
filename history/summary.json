@@ -12,7 +12,7 @@
     "uptimeYear": "98.50%",
     "time": 970,
     "timeDay": 1093,
-    "timeWeek": 1006,
+    "timeWeek": 1029,
     "timeMonth": 928,
     "timeYear": 948,
     "dailyMinutesDown": {
@@ -40,7 +40,7 @@
     "uptimeYear": "98.08%",
     "time": 856,
     "timeDay": 1237,
-    "timeWeek": 983,
+    "timeWeek": 993,
     "timeMonth": 880,
     "timeYear": 911,
     "dailyMinutesDown": {
@@ -71,7 +71,7 @@
     "uptimeYear": "98.33%",
     "time": 1447,
     "timeDay": 1149,
-    "timeWeek": 1692,
+    "timeWeek": 1703,
     "timeMonth": 1543,
     "timeYear": 1499,
     "dailyMinutesDown": {
@@ -102,7 +102,7 @@
     "uptimeYear": "98.41%",
     "time": 121,
     "timeDay": 131,
-    "timeWeek": 128,
+    "timeWeek": 129,
     "timeMonth": 116,
     "timeYear": 120,
     "dailyMinutesDown": {
@@ -131,7 +131,7 @@
     "uptimeYear": "98.38%",
     "time": 801,
     "timeDay": 808,
-    "timeWeek": 814,
+    "timeWeek": 823,
     "timeMonth": 788,
     "timeYear": 825,
     "dailyMinutesDown": {
@@ -161,7 +161,7 @@
     "uptimeYear": "98.51%",
     "time": 725,
     "timeDay": 617,
-    "timeWeek": 795,
+    "timeWeek": 788,
     "timeMonth": 700,
     "timeYear": 751,
     "dailyMinutesDown": {
@@ -189,7 +189,7 @@
     "uptimeYear": "98.54%",
     "time": 832,
     "timeDay": 741,
-    "timeWeek": 912,
+    "timeWeek": 900,
     "timeMonth": 816,
     "timeYear": 848,
     "dailyMinutesDown": {
@@ -216,7 +216,7 @@
     "uptimeYear": "98.54%",
     "time": 121,
     "timeDay": 150,
-    "timeWeek": 130,
+    "timeWeek": 132,
     "timeMonth": 117,
     "timeYear": 120,
     "dailyMinutesDown": {
@@ -243,7 +243,7 @@
     "uptimeYear": "95.28%",
     "time": 186,
     "timeDay": 187,
-    "timeWeek": 166,
+    "timeWeek": 167,
     "timeMonth": 152,
     "timeYear": 176,
     "dailyMinutesDown": {
@@ -292,7 +292,7 @@
     "uptimeYear": "98.44%",
     "time": 163,
     "timeDay": 177,
-    "timeWeek": 161,
+    "timeWeek": 158,
     "timeMonth": 161,
     "timeYear": 171,
     "dailyMinutesDown": {
@@ -321,7 +321,7 @@
     "uptimeYear": "98.54%",
     "time": 683,
     "timeDay": 948,
-    "timeWeek": 833,
+    "timeWeek": 848,
     "timeMonth": 679,
     "timeYear": 699,
     "dailyMinutesDown": {
@@ -348,7 +348,7 @@
     "uptimeYear": "98.54%",
     "time": 675,
     "timeDay": 777,
-    "timeWeek": 752,
+    "timeWeek": 745,
     "timeMonth": 633,
     "timeYear": 697,
     "dailyMinutesDown": {
@@ -375,7 +375,7 @@
     "uptimeYear": "98.54%",
     "time": 771,
     "timeDay": 964,
-    "timeWeek": 873,
+    "timeWeek": 887,
     "timeMonth": 795,
     "timeYear": 785,
     "dailyMinutesDown": {
@@ -394,15 +394,15 @@
     "url": "kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-smtp-port-25",
-    "status": "up",
+    "status": "down",
     "uptime": "98.18%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "94.60%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "94.61%",
     "uptimeMonth": "87.68%",
     "uptimeYear": "97.30%",
     "time": 121,
     "timeDay": 125,
-    "timeWeek": 126,
+    "timeWeek": 127,
     "timeMonth": 123,
     "timeYear": 121,
     "dailyMinutesDown": {
@@ -446,7 +446,7 @@
     "uptimeYear": "98.53%",
     "time": 121,
     "timeDay": 152,
-    "timeWeek": 130,
+    "timeWeek": 133,
     "timeMonth": 117,
     "timeYear": 120,
     "dailyMinutesDown": {
@@ -474,7 +474,7 @@
     "uptimeYear": "98.53%",
     "time": 121,
     "timeDay": 150,
-    "timeWeek": 129,
+    "timeWeek": 130,
     "timeMonth": 116,
     "timeYear": 120,
     "dailyMinutesDown": {
@@ -495,14 +495,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-imap-port-993",
     "status": "up",
-    "uptime": "98.81%",
+    "uptime": "98.82%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.53%",
     "time": 121,
     "timeDay": 153,
-    "timeWeek": 129,
+    "timeWeek": 131,
     "timeMonth": 117,
     "timeYear": 120,
     "dailyMinutesDown": {
@@ -530,7 +530,7 @@
     "uptimeYear": "98.54%",
     "time": 1004,
     "timeDay": 1357,
-    "timeWeek": 1371,
+    "timeWeek": 1378,
     "timeMonth": 1168,
     "timeYear": 1058,
     "dailyMinutesDown": {
@@ -557,7 +557,7 @@
     "uptimeYear": "99.65%",
     "time": 823,
     "timeDay": 1104,
-    "timeWeek": 915,
+    "timeWeek": 948,
     "timeMonth": 833,
     "timeYear": 823,
     "dailyMinutesDown": {
@@ -579,7 +579,7 @@
     "uptimeYear": "99.85%",
     "time": 614,
     "timeDay": 611,
-    "timeWeek": 622,
+    "timeWeek": 628,
     "timeMonth": 607,
     "timeYear": 614,
     "dailyMinutesDown": {
@@ -599,7 +599,7 @@
     "uptimeYear": "100.00%",
     "time": 610,
     "timeDay": 629,
-    "timeWeek": 648,
+    "timeWeek": 643,
     "timeMonth": 592,
     "timeYear": 610,
     "dailyMinutesDown": {}
@@ -617,7 +617,7 @@
     "uptimeYear": "100.00%",
     "time": 1006,
     "timeDay": 1222,
-    "timeWeek": 1186,
+    "timeWeek": 1210,
     "timeMonth": 962,
     "timeYear": 1006,
     "dailyMinutesDown": {}
@@ -635,7 +635,7 @@
     "uptimeYear": "100.00%",
     "time": 714,
     "timeDay": 769,
-    "timeWeek": 784,
+    "timeWeek": 791,
     "timeMonth": 675,
     "timeYear": 714,
     "dailyMinutesDown": {}
@@ -653,7 +653,7 @@
     "uptimeYear": "99.52%",
     "time": 1222,
     "timeDay": 1213,
-    "timeWeek": 1275,
+    "timeWeek": 1272,
     "timeMonth": 1111,
     "timeYear": 1222,
     "dailyMinutesDown": {
@@ -674,7 +674,7 @@
     "uptimeYear": "100.00%",
     "time": 553,
     "timeDay": 736,
-    "timeWeek": 650,
+    "timeWeek": 657,
     "timeMonth": 565,
     "timeYear": 553,
     "dailyMinutesDown": {}
@@ -692,7 +692,7 @@
     "uptimeYear": "100.00%",
     "time": 881,
     "timeDay": 1170,
-    "timeWeek": 1040,
+    "timeWeek": 1019,
     "timeMonth": 886,
     "timeYear": 881,
     "dailyMinutesDown": {}
@@ -757,11 +757,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mastopics.kaki87.net.ico",
     "slug": "mastopics",
     "status": "up",
-    "uptime": "88.41%",
+    "uptime": "88.59%",
     "uptimeDay": "83.55%",
-    "uptimeWeek": "88.41%",
-    "uptimeMonth": "88.41%",
-    "uptimeYear": "88.41%",
+    "uptimeWeek": "88.59%",
+    "uptimeMonth": "88.59%",
+    "uptimeYear": "88.59%",
     "time": 1458,
     "timeDay": 1332,
     "timeWeek": 1458,
