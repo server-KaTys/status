@@ -394,16 +394,16 @@
     "url": "kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-smtp-port-25",
-    "status": "down",
+    "status": "up",
     "uptime": "98.18%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "94.61%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "94.60%",
     "uptimeMonth": "87.68%",
     "uptimeYear": "97.30%",
     "time": 121,
-    "timeDay": 119,
-    "timeWeek": 121,
-    "timeMonth": 120,
+    "timeDay": 118,
+    "timeWeek": 120,
+    "timeMonth": 119,
     "timeYear": 120,
     "dailyMinutesDown": {
       "2026-02-03": 161,
@@ -430,7 +430,7 @@
       "2026-12-07": 44,
       "2026-12-06": 307,
       "2026-12-10": 192,
-      "2026-12-12": 1
+      "2026-12-12": 2
     }
   },
   {
