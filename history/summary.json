@@ -14,7 +14,7 @@
     "timeDay": 0,
     "timeWeek": 1073,
     "timeMonth": 927,
-    "timeYear": 948,
+    "timeYear": 949,
     "dailyMinutesDown": {
       "2026-02-03": 160,
       "2026-02-02": 1440,
@@ -42,7 +42,7 @@
     "timeDay": 0,
     "timeWeek": 1024,
     "timeMonth": 878,
-    "timeYear": 911,
+    "timeYear": 912,
     "dailyMinutesDown": {
       "2026-02-03": 160,
       "2026-02-02": 1440,
@@ -73,7 +73,7 @@
     "timeDay": 0,
     "timeWeek": 1748,
     "timeMonth": 1554,
-    "timeYear": 1500,
+    "timeYear": 1501,
     "dailyMinutesDown": {
       "2026-02-03": 160,
       "2026-02-02": 1440,
@@ -133,7 +133,7 @@
     "timeDay": 0,
     "timeWeek": 858,
     "timeMonth": 786,
-    "timeYear": 825,
+    "timeYear": 826,
     "dailyMinutesDown": {
       "2026-01-11": 659,
       "2026-01-10": 16,
@@ -163,7 +163,7 @@
     "timeDay": 0,
     "timeWeek": 806,
     "timeMonth": 696,
-    "timeYear": 751,
+    "timeYear": 752,
     "dailyMinutesDown": {
       "2026-02-03": 160,
       "2026-02-02": 1440,
@@ -323,7 +323,7 @@
     "timeDay": 0,
     "timeWeek": 876,
     "timeMonth": 681,
-    "timeYear": 699,
+    "timeYear": 700,
     "dailyMinutesDown": {
       "2026-02-03": 160,
       "2026-02-02": 1440,
@@ -377,7 +377,7 @@
     "timeDay": 0,
     "timeWeek": 904,
     "timeMonth": 798,
-    "timeYear": 785,
+    "timeYear": 786,
     "dailyMinutesDown": {
       "2026-02-03": 161,
       "2026-02-02": 1440,
@@ -394,10 +394,10 @@
     "url": "kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-smtp-port-25",
-    "status": "up",
+    "status": "down",
     "uptime": "98.18%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "97.12%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "97.36%",
     "uptimeMonth": "87.68%",
     "uptimeYear": "97.30%",
     "time": 120,
@@ -430,7 +430,7 @@
       "2026-12-07": 44,
       "2026-12-06": 307,
       "2026-12-10": 192,
-      "2026-12-13": 2
+      "2026-12-13": 1
     }
   },
   {
@@ -532,7 +532,7 @@
     "timeDay": 0,
     "timeWeek": 1428,
     "timeMonth": 1182,
-    "timeYear": 1058,
+    "timeYear": 1059,
     "dailyMinutesDown": {
       "2026-02-03": 161,
       "2026-02-02": 1440,
@@ -757,11 +757,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mastopics.kaki87.net.ico",
     "slug": "mastopics",
     "status": "up",
-    "uptime": "94.90%",
+    "uptime": "94.92%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "94.90%",
-    "uptimeMonth": "94.90%",
-    "uptimeYear": "94.90%",
+    "uptimeWeek": "94.92%",
+    "uptimeMonth": "94.92%",
+    "uptimeYear": "94.92%",
     "time": 1458,
     "timeDay": 0,
     "timeWeek": 1458,
