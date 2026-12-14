@@ -394,9 +394,9 @@
     "url": "kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-smtp-port-25",
-    "status": "down",
+    "status": "up",
     "uptime": "98.18%",
-    "uptimeDay": "99.94%",
+    "uptimeDay": "99.89%",
     "uptimeWeek": "97.91%",
     "uptimeMonth": "87.68%",
     "uptimeYear": "97.30%",
@@ -430,7 +430,7 @@
       "2026-12-07": 44,
       "2026-12-06": 307,
       "2026-12-10": 192,
-      "2026-12-14": 1
+      "2026-12-14": 2
     }
   },
   {
@@ -757,11 +757,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mastopics.kaki87.net.ico",
     "slug": "mastopics",
     "status": "up",
-    "uptime": "94.98%",
+    "uptime": "94.99%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "94.98%",
-    "uptimeMonth": "94.98%",
-    "uptimeYear": "94.98%",
+    "uptimeWeek": "94.99%",
+    "uptimeMonth": "94.99%",
+    "uptimeYear": "94.99%",
     "time": 1458,
     "timeDay": 0,
     "timeWeek": 1458,
