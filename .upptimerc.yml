@@ -54,10 +54,6 @@ sites:
     url: https://dl.kaki87.net
     expectedStatusCodes:
       - 200
-  - name: 'Mail - SMTP (port 25)'
-    check: tcp-ping
-    url: kaki87.net
-    port: 25
   - name: 'Mail - SMTP (port 465)'
     check: tcp-ping
     url: kaki87.net
