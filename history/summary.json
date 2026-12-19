@@ -4,11 +4,11 @@
     "url": "https://tianalemesle.fr",
     "icon": "https://icons.duckduckgo.com/ip3/tianalemesle.fr.ico",
     "slug": "portfolio",
-    "status": "up",
+    "status": "down",
     "uptime": "99.24%",
-    "uptimeDay": "99.53%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "97.76%",
+    "uptimeWeek": "99.68%",
+    "uptimeMonth": "99.93%",
     "uptimeYear": "98.50%",
     "time": 970,
     "timeDay": 971,
@@ -25,7 +25,7 @@
       "2026-01-28": 134,
       "2026-03-03": 177,
       "2026-11-09": 206,
-      "2026-12-19": 7
+      "2026-12-19": 32
     }
   },
   {
@@ -33,12 +33,12 @@
     "url": "https://shields.kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/shields.kaki87.net.ico",
     "slug": "shields",
-    "status": "up",
+    "status": "down",
     "uptime": "99.02%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.08%",
+    "uptimeDay": "98.10%",
+    "uptimeWeek": "99.73%",
+    "uptimeMonth": "99.94%",
+    "uptimeYear": "98.07%",
     "time": 859,
     "timeDay": 887,
     "timeWeek": 898,
@@ -56,7 +56,8 @@
       "2026-05-08": 384,
       "2026-10-07": 1256,
       "2026-10-06": 586,
-      "2026-11-09": 202
+      "2026-11-09": 202,
+      "2026-12-19": 27
     }
   },
   {
@@ -64,12 +65,12 @@
     "url": "https://git.kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/git.kaki87.net.ico",
     "slug": "git",
-    "status": "up",
+    "status": "down",
     "uptime": "99.06%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.46%",
-    "uptimeYear": "98.33%",
+    "uptimeDay": "98.43%",
+    "uptimeWeek": "99.78%",
+    "uptimeMonth": "99.41%",
+    "uptimeYear": "98.32%",
     "time": 1455,
     "timeDay": 1973,
     "timeWeek": 1660,
@@ -87,7 +88,8 @@
       "2026-08-15": 469,
       "2026-10-25": 222,
       "2026-11-09": 197,
-      "2026-12-11": 238
+      "2026-12-11": 238,
+      "2026-12-19": 23
     }
   },
   {
@@ -124,12 +126,12 @@
     "url": "https://api.playsearch.kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/api.playsearch.kaki87.net.ico",
     "slug": "play-search",
-    "status": "up",
+    "status": "down",
     "uptime": "99.14%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.38%",
+    "uptimeDay": "98.80%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.96%",
+    "uptimeYear": "98.37%",
     "time": 807,
     "timeDay": 1131,
     "timeWeek": 1001,
@@ -146,7 +148,8 @@
       "2026-01-29": 1440,
       "2026-01-28": 131,
       "2026-03-03": 177,
-      "2026-11-09": 192
+      "2026-11-09": 192,
+      "2026-12-19": 17
     }
   },
   {
@@ -154,12 +157,12 @@
     "url": "https://api.kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/api.kaki87.net.ico",
     "slug": "general-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.24%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.51%",
+    "uptimeDay": "99.14%",
+    "uptimeWeek": "99.88%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "98.50%",
     "time": 728,
     "timeDay": 947,
     "timeWeek": 822,
@@ -174,7 +177,8 @@
       "2026-01-29": 1440,
       "2026-01-28": 131,
       "2026-03-03": 177,
-      "2026-11-09": 187
+      "2026-11-09": 187,
+      "2026-12-19": 12
     }
   },
   {
@@ -182,11 +186,11 @@
     "url": "https://dashboard.kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/dashboard.kaki87.net.ico",
     "slug": "dashboard",
-    "status": "up",
+    "status": "down",
     "uptime": "99.34%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.48%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "98.54%",
     "time": 834,
     "timeDay": 1057,
@@ -201,7 +205,8 @@
       "2026-01-30": 1440,
       "2026-01-29": 1440,
       "2026-01-28": 131,
-      "2026-03-03": 177
+      "2026-03-03": 177,
+      "2026-12-19": 8
     }
   },
   {
@@ -209,11 +214,11 @@
     "url": "kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "caddy",
-    "status": "up",
+    "status": "down",
     "uptime": "99.26%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.76%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "98.54%",
     "time": 121,
     "timeDay": 152,
@@ -228,7 +233,8 @@
       "2026-01-30": 1440,
       "2026-01-29": 1440,
       "2026-01-28": 130,
-      "2026-03-03": 177
+      "2026-03-03": 177,
+      "2026-12-19": 3
     }
   },
   {
@@ -236,16 +242,16 @@
     "url": "https://discord.com/api/guilds/1184503220060573746/widget.json",
     "icon": "https://icons.duckduckgo.com/ip3/discord.com.ico",
     "slug": "invite-tracker-discord-bot",
-    "status": "up",
+    "status": "down",
     "uptime": "97.56%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.78%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "95.28%",
-    "time": 185,
-    "timeDay": 190,
-    "timeWeek": 189,
-    "timeMonth": 167,
+    "time": 184,
+    "timeDay": 165,
+    "timeWeek": 177,
+    "timeMonth": 164,
     "timeYear": 176,
     "dailyMinutesDown": {
       "2026-02-03": 160,
@@ -277,7 +283,8 @@
       "2026-09-15": 223,
       "2026-09-23": 245,
       "2026-10-20": 61,
-      "2026-11-04": 313
+      "2026-11-04": 313,
+      "2026-12-19": 3
     }
   },
   {
@@ -285,17 +292,17 @@
     "url": "$DISCORD_WAREZ_MONITORING_GUILD_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "warez-discord-bot",
-    "status": "up",
+    "status": "down",
     "uptime": "99.15%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.44%",
+    "uptimeDay": "99.79%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "98.43%",
     "time": 164,
-    "timeDay": 157,
-    "timeWeek": 168,
-    "timeMonth": 169,
-    "timeYear": 172,
+    "timeDay": 90,
+    "timeWeek": 150,
+    "timeMonth": 165,
+    "timeYear": 171,
     "dailyMinutesDown": {
       "2026-01-22": 520,
       "2026-02-03": 160,
@@ -306,7 +313,8 @@
       "2026-01-29": 1440,
       "2026-01-28": 129,
       "2026-03-03": 177,
-      "2026-08-07": 38
+      "2026-08-07": 38,
+      "2026-12-19": 3
     }
   },
   {
@@ -314,17 +322,17 @@
     "url": "https://wzdl.kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/wzdl.kaki87.net.ico",
     "slug": "warez-download-api",
-    "status": "up",
+    "status": "down",
     "uptime": "98.89%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.70%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.69%",
     "uptimeMonth": "99.93%",
     "uptimeYear": "98.54%",
-    "time": 685,
-    "timeDay": 913,
-    "timeWeek": 755,
-    "timeMonth": 711,
-    "timeYear": 703,
+    "time": 684,
+    "timeDay": 587,
+    "timeWeek": 706,
+    "timeMonth": 698,
+    "timeYear": 701,
     "dailyMinutesDown": {
       "2026-02-03": 160,
       "2026-02-02": 1440,
@@ -334,7 +342,8 @@
       "2026-01-29": 1440,
       "2026-01-28": 129,
       "2026-03-03": 177,
-      "2026-12-18": 30
+      "2026-12-18": 30,
+      "2026-12-19": 1
     }
   },
   {
@@ -343,7 +352,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "private-service-2-app",
     "status": "up",
-    "uptime": "98.86%",
+    "uptime": "98.87%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -697,18 +706,20 @@
     "url": "https://live-si.de",
     "icon": "https://icons.duckduckgo.com/ip3/live-si.de.ico",
     "slug": "live-si-de",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 1569,
-    "timeDay": 1864,
-    "timeWeek": 1522,
-    "timeMonth": 1569,
-    "timeYear": 1569,
-    "dailyMinutesDown": {}
+    "status": "down",
+    "uptime": "99.99%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
+    "time": 1450,
+    "timeDay": 1328,
+    "timeWeek": 1382,
+    "timeMonth": 1450,
+    "timeYear": 1450,
+    "dailyMinutesDown": {
+      "2026-12-19": 1
+    }
   },
   {
     "name": "Mastopics",
@@ -716,11 +727,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mastopics.kaki87.net.ico",
     "slug": "mastopics",
     "status": "up",
-    "uptime": "98.07%",
+    "uptime": "98.10%",
     "uptimeDay": "98.88%",
     "uptimeWeek": "99.84%",
-    "uptimeMonth": "98.07%",
-    "uptimeYear": "98.07%",
+    "uptimeMonth": "98.10%",
+    "uptimeYear": "98.10%",
     "time": 1466,
     "timeDay": 1317,
     "timeWeek": 1470,
@@ -736,18 +747,20 @@
     "url": "https://tesseract.kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/tesseract.kaki87.net.ico",
     "slug": "tesseract",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 876,
-    "timeDay": 966,
-    "timeWeek": 859,
-    "timeMonth": 876,
-    "timeYear": 876,
-    "dailyMinutesDown": {}
+    "status": "down",
+    "uptime": "99.99%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
+    "time": 819,
+    "timeDay": 610,
+    "timeWeek": 783,
+    "timeMonth": 819,
+    "timeYear": 819,
+    "dailyMinutesDown": {
+      "2026-12-19": 1
+    }
   },
   {
     "name": "Manjaro Packages",
