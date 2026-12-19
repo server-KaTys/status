@@ -4,10 +4,10 @@
     "url": "https://tianalemesle.fr",
     "icon": "https://icons.duckduckgo.com/ip3/tianalemesle.fr.ico",
     "slug": "portfolio",
-    "status": "up",
+    "status": "down",
     "uptime": "99.24%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.50%",
     "time": 970,
@@ -24,7 +24,8 @@
       "2026-01-29": 1440,
       "2026-01-28": 134,
       "2026-03-03": 177,
-      "2026-11-09": 206
+      "2026-11-09": 206,
+      "2026-12-19": 1
     }
   },
   {
@@ -235,16 +236,16 @@
     "url": "https://discord.com/api/guilds/1184503220060573746/widget.json",
     "icon": "https://icons.duckduckgo.com/ip3/discord.com.ico",
     "slug": "invite-tracker-discord-bot",
-    "status": "up",
+    "status": "down",
     "uptime": "97.56%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "95.28%",
     "time": 185,
-    "timeDay": 278,
-    "timeWeek": 201,
-    "timeMonth": 167,
+    "timeDay": 152,
+    "timeWeek": 179,
+    "timeMonth": 163,
     "timeYear": 176,
     "dailyMinutesDown": {
       "2026-02-03": 160,
@@ -276,7 +277,8 @@
       "2026-09-15": 223,
       "2026-09-23": 245,
       "2026-10-20": 61,
-      "2026-11-04": 313
+      "2026-11-04": 313,
+      "2026-12-19": 1
     }
   },
   {
@@ -714,11 +716,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mastopics.kaki87.net.ico",
     "slug": "mastopics",
     "status": "up",
-    "uptime": "98.05%",
+    "uptime": "98.16%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.05%",
-    "uptimeYear": "98.05%",
+    "uptimeMonth": "98.16%",
+    "uptimeYear": "98.16%",
     "time": 1514,
     "timeDay": 1544,
     "timeWeek": 1546,
