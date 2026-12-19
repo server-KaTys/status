@@ -1,7 +1,7 @@
 url: $DISCORD_WAREZ_MONITORING_GUILD_URL
-status: up
+status: down
 code: 200
-responseTime: 157
-lastUpdated: 2026-12-19T01:56:10.216Z
+responseTime: 22
+lastUpdated: 2026-12-19T23:07:44.745Z
 startTime: 2024-12-31T23:08:40.299Z
 generator: Upptime <https://github.com/upptime/upptime>
