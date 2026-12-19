@@ -1,7 +1,7 @@
 url: https://tesseract.kaki87.net
-status: up
-code: 200
-responseTime: 966
-lastUpdated: 2026-12-19T01:56:33.447Z
+status: down
+code: 502
+responseTime: 253
+lastUpdated: 2026-12-19T23:10:21.205Z
 startTime: 2026-12-10T17:44:00.701Z
 generator: Upptime <https://github.com/upptime/upptime>
