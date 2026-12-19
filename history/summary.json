@@ -4,13 +4,13 @@
     "url": "https://tianalemesle.fr",
     "icon": "https://icons.duckduckgo.com/ip3/tianalemesle.fr.ico",
     "slug": "portfolio",
-    "status": "up",
+    "status": "down",
     "uptime": "99.24%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.60%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "98.50%",
-    "time": 970,
+    "time": 971,
     "timeDay": 1076,
     "timeWeek": 984,
     "timeMonth": 956,
@@ -24,7 +24,8 @@
       "2026-01-29": 1440,
       "2026-01-28": 134,
       "2026-03-03": 177,
-      "2026-11-09": 206
+      "2026-11-09": 206,
+      "2026-12-19": 6
     }
   },
   {
@@ -714,20 +715,20 @@
     "url": "https://mastopics.kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/mastopics.kaki87.net.ico",
     "slug": "mastopics",
-    "status": "down",
-    "uptime": "98.15%",
-    "uptimeDay": "99.63%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "98.15%",
-    "uptimeYear": "98.15%",
-    "time": 1480,
-    "timeDay": 1328,
-    "timeWeek": 1492,
-    "timeMonth": 1480,
-    "timeYear": 1480,
+    "status": "up",
+    "uptime": "98.07%",
+    "uptimeDay": "98.88%",
+    "uptimeWeek": "99.84%",
+    "uptimeMonth": "98.07%",
+    "uptimeYear": "98.07%",
+    "time": 1466,
+    "timeDay": 1317,
+    "timeWeek": 1470,
+    "timeMonth": 1466,
+    "timeYear": 1466,
     "dailyMinutesDown": {
       "2026-12-11": 237,
-      "2026-12-19": 5
+      "2026-12-19": 16
     }
   },
   {
