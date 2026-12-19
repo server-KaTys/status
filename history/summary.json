@@ -4,16 +4,16 @@
     "url": "https://tianalemesle.fr",
     "icon": "https://icons.duckduckgo.com/ip3/tianalemesle.fr.ico",
     "slug": "portfolio",
-    "status": "down",
+    "status": "up",
     "uptime": "99.24%",
-    "uptimeDay": "99.59%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.25%",
+    "uptimeWeek": "99.89%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "98.50%",
     "time": 970,
-    "timeDay": 1018,
-    "timeWeek": 959,
-    "timeMonth": 949,
+    "timeDay": 1076,
+    "timeWeek": 984,
+    "timeMonth": 956,
     "timeYear": 951,
     "dailyMinutesDown": {
       "2026-02-03": 160,
@@ -25,7 +25,7 @@
       "2026-01-28": 134,
       "2026-03-03": 177,
       "2026-11-09": 206,
-      "2026-12-19": 6
+      "2026-12-19": 11
     }
   },
   {
