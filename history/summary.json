@@ -713,20 +713,20 @@
     "url": "https://mastopics.kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/mastopics.kaki87.net.ico",
     "slug": "mastopics",
-    "status": "down",
-    "uptime": "98.17%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "98.17%",
-    "uptimeYear": "98.17%",
-    "time": 1514,
-    "timeDay": 1544,
-    "timeWeek": 1546,
-    "timeMonth": 1514,
-    "timeYear": 1514,
+    "status": "up",
+    "uptime": "98.16%",
+    "uptimeDay": "99.82%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "98.16%",
+    "uptimeYear": "98.16%",
+    "time": 1480,
+    "timeDay": 1328,
+    "timeWeek": 1492,
+    "timeMonth": 1480,
+    "timeYear": 1480,
     "dailyMinutesDown": {
       "2026-12-11": 237,
-      "2026-12-19": 2
+      "2026-12-19": 3
     }
   },
   {
