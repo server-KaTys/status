@@ -528,10 +528,10 @@
     "url": "https://linkwarden.kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/linkwarden.kaki87.net.ico",
     "slug": "linkwarden",
-    "status": "up",
+    "status": "down",
     "uptime": "99.86%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.87%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.86%",
     "time": 624,
@@ -540,7 +540,8 @@
     "timeMonth": 652,
     "timeYear": 624,
     "dailyMinutesDown": {
-      "2026-10-12": 303
+      "2026-10-12": 303,
+      "2026-12-19": 2
     }
   },
   {
@@ -696,19 +697,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/live-si.de.ico",
     "slug": "live-si-de",
     "status": "up",
-    "uptime": "99.98%",
-    "uptimeDay": "99.86%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.98%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 1569,
     "timeDay": 1864,
     "timeWeek": 1522,
     "timeMonth": 1569,
     "timeYear": 1569,
-    "dailyMinutesDown": {
-      "2026-12-19": 2
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Mastopics",
@@ -716,11 +715,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mastopics.kaki87.net.ico",
     "slug": "mastopics",
     "status": "up",
-    "uptime": "98.17%",
+    "uptime": "98.18%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.17%",
-    "uptimeYear": "98.17%",
+    "uptimeMonth": "98.18%",
+    "uptimeYear": "98.18%",
     "time": 1514,
     "timeDay": 1544,
     "timeWeek": 1546,
