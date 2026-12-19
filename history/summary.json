@@ -568,19 +568,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/bugsink.kaki87.net.ico",
     "slug": "bugsink",
     "status": "up",
-    "uptime": "99.99%",
-    "uptimeDay": "99.13%",
-    "uptimeWeek": "99.88%",
-    "uptimeMonth": "99.97%",
-    "uptimeYear": "99.99%",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
     "time": 1021,
     "timeDay": 1281,
     "timeWeek": 1284,
     "timeMonth": 1058,
     "timeYear": 1021,
-    "dailyMinutesDown": {
-      "2026-12-19": 13
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "GlitchTip",
@@ -589,18 +587,16 @@
     "slug": "glitch-tip",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.47%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 725,
     "timeDay": 784,
     "timeWeek": 913,
     "timeMonth": 756,
     "timeYear": 725,
-    "dailyMinutesDown": {
-      "2026-12-19": 8
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Speedtest Tracker",
@@ -718,19 +714,20 @@
     "url": "https://mastopics.kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/mastopics.kaki87.net.ico",
     "slug": "mastopics",
-    "status": "up",
-    "uptime": "98.19%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.19%",
-    "uptimeYear": "98.19%",
+    "status": "down",
+    "uptime": "98.15%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "98.15%",
+    "uptimeYear": "98.15%",
     "time": 1480,
     "timeDay": 1328,
     "timeWeek": 1492,
     "timeMonth": 1480,
     "timeYear": 1480,
     "dailyMinutesDown": {
-      "2026-12-11": 237
+      "2026-12-11": 237,
+      "2026-12-19": 5
     }
   },
   {
