@@ -695,19 +695,19 @@
     "url": "https://live-si.de",
     "icon": "https://icons.duckduckgo.com/ip3/live-si.de.ico",
     "slug": "live-si-de",
-    "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
-    "time": 1548,
-    "timeDay": 1966,
-    "timeWeek": 1488,
-    "timeMonth": 1548,
-    "timeYear": 1548,
+    "status": "up",
+    "uptime": "99.98%",
+    "uptimeDay": "99.86%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.98%",
+    "time": 1569,
+    "timeDay": 1864,
+    "timeWeek": 1522,
+    "timeMonth": 1569,
+    "timeYear": 1569,
     "dailyMinutesDown": {
-      "2026-12-19": 1
+      "2026-12-19": 2
     }
   },
   {
