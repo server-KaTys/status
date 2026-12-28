@@ -65,17 +65,17 @@
     "url": "https://git.kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/git.kaki87.net.ico",
     "slug": "git",
-    "status": "up",
+    "status": "down",
     "uptime": "99.07%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.40%",
     "uptimeYear": "98.32%",
     "time": 1469,
-    "timeDay": 2079,
-    "timeWeek": 1762,
-    "timeMonth": 1697,
-    "timeYear": 1528,
+    "timeDay": 1441,
+    "timeWeek": 1642,
+    "timeMonth": 1671,
+    "timeYear": 1526,
     "dailyMinutesDown": {
       "2026-02-03": 160,
       "2026-02-02": 1440,
@@ -89,7 +89,8 @@
       "2026-10-25": 222,
       "2026-11-09": 197,
       "2026-12-11": 238,
-      "2026-12-19": 24
+      "2026-12-19": 24,
+      "2026-12-28": 1
     }
   },
   {
@@ -97,10 +98,10 @@
     "url": "git.kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "git-ssh",
-    "status": "up",
+    "status": "down",
     "uptime": "99.13%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.46%",
     "uptimeYear": "98.41%",
     "time": 121,
@@ -118,7 +119,8 @@
       "2026-01-28": 132,
       "2026-03-03": 177,
       "2026-08-15": 468,
-      "2026-12-11": 237
+      "2026-12-11": 237,
+      "2026-12-28": 1
     }
   },
   {
@@ -244,7 +246,7 @@
     "status": "up",
     "uptime": "96.78%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "33.89%",
+    "uptimeWeek": "34.74%",
     "uptimeMonth": "80.69%",
     "uptimeYear": "93.68%",
     "time": 183,
@@ -731,20 +733,21 @@
     "url": "https://mastopics.kaki87.net",
     "icon": "https://icons.duckduckgo.com/ip3/mastopics.kaki87.net.ico",
     "slug": "mastopics",
-    "status": "up",
+    "status": "down",
     "uptime": "98.99%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "98.99%",
     "uptimeYear": "98.99%",
-    "time": 1479,
-    "timeDay": 1393,
-    "timeWeek": 1502,
-    "timeMonth": 1479,
-    "timeYear": 1479,
+    "time": 1453,
+    "timeDay": 1143,
+    "timeWeek": 1426,
+    "timeMonth": 1453,
+    "timeYear": 1453,
     "dailyMinutesDown": {
       "2026-12-11": 237,
-      "2026-12-19": 16
+      "2026-12-19": 16,
+      "2026-12-28": 1
     }
   },
   {
